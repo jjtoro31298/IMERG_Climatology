@@ -1,3 +1,19 @@
+# ---------------------------------------------------------------------------
+# EN: Builds the climatology of IMERG precipitation (mean and standard
+#     deviation for each calendar day, 366 days) over a study region, for
+#     accumulation windows of 1 day (no accumulation), 7, 15 and 30 days.
+#     It reads the original IMERG NetCDF and a reference climatology file (only
+#     to take its time coordinate) and writes one NetCDF per accumulation
+#     window in data/output.
+#
+# ES: Construye la climatologia de precipitacion IMERG (media y desviacion
+#     estandar para cada dia del calendario, 366 dias) en una region de
+#     estudio, para ventanas de acumulacion de 1 dia (sin acumulacion), 7, 15
+#     y 30 dias. Lee el NetCDF original de IMERG y un archivo de climatologia
+#     de referencia (solo para tomar su coordenada de tiempo) y escribe un
+#     NetCDF por ventana de acumulacion en data/output.
+# ---------------------------------------------------------------------------
+
 import os
 
 import numpy as np
