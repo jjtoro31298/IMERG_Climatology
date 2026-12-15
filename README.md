@@ -1,10 +1,11 @@
 # IMERG Daily Climatology
 **Mean and standard deviation of precipitation for each calendar day and several accumulation windows (Python)**
+
 **Media y desviación estándar de la precipitación para cada día del calendario y varias ventanas de acumulación (Python)**
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Overview
 A climatology describes the "usual" precipitation for each day of the year, and it is the reference against which anomalies and forecast skill are normally measured. This script builds it from the IMERG satellite precipitation record: for every grid cell of a study region it computes the mean and the standard deviation of the precipitation of each calendar day, for daily values and for accumulated precipitation over 7, 15 and 30 days.
@@ -48,7 +49,7 @@ The NetCDF files are **not included** because of their size. IMERG precipitation
 
 ---
 
-## 🇪🇸 Español
+## Español
 
 ### Descripción general
 Una climatología describe la precipitación "habitual" de cada día del año y es la referencia con la que normalmente se miden las anomalías y la habilidad de un pronóstico. Este script la construye a partir del registro satelital de precipitación IMERG: para cada celda de una región de estudio calcula la media y la desviación estándar de la precipitación de cada día del calendario, tanto para valores diarios como para la precipitación acumulada en 7, 15 y 30 días.
